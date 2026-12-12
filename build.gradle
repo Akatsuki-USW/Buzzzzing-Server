@@ -72,7 +72,7 @@ dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-data-redis'
 
 	// IOUtils
-	implementation 'commons-io:commons-io:2.7'
+	implementation 'commons-io:commons-io:2.22.0'
 }
 
 tasks.named('test') {
